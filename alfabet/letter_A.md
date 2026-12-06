@@ -14,7 +14,6 @@
 |------------|----------|
 | naam | 名字 |
 | maandag | 星期一 |
-| maan | 月亮 |
 | Alkmaar | 北部城市 |
 | Isaac | 以色列的祖宗 |
 | aangenaam | 令人愉快 |
