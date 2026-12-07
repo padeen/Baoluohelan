@@ -9,11 +9,13 @@
 | week | 星期 |
 | iedereen | 每个人 |
 | veel | 很多 |
-| idee | 主意；想法 |
+| idee | 主意 |
 | Nederland | 荷兰 |
 | Peter | 彼得 |
 | lezen | 阅读 |
 | leven | 生活 |
+| feest | 节日 |
+| regen | 雨 |
 | december | 十二月 |
 | Wenen | 维也纳 |
 | les | 课 |
@@ -21,7 +23,7 @@
 | docent | 教师 |
 | student | 学生 |
 | werken | 工作 |
-| best | 最好；尽最大努力 |
+| best | 尽力 |
 
 ## 练习句子
 
