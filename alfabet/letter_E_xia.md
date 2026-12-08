@@ -49,9 +49,9 @@ Het is slecht weer.
 
 ---
 
-Mensen vinden rekenen niet makkelijk.
+Rekenen is niet makkelijk.
 
-人们觉得计算不容易。
+计算不容易。。
 
 ---
 
