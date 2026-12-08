@@ -15,13 +15,13 @@
 | makkelijk | 容易 |
 | Nederlands | 荷兰语 |
 | belangrijk | 重要 |
-| leren | 学习 |
 | wanneer | 什么时候 |
-| probeer | 试一试 |
+| proberen | 试一试 |
+| leren | 学习 |
 | het weer | 天气 |
 | appel | 苹果 |
-| winkel | 商店 |
 | hemel | 天堂 |
+| winkel | 商店 |
 
 ## 练习句子
 
